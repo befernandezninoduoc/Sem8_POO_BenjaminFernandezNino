@@ -84,6 +84,6 @@ Bash
 # Ejemplo (solo si la ejecución es por terminal)
 java -cp "ruta/a/clases;ruta/a/recursos" ui.Main
 
-Repositorio GitHub: [https://www.google.com/search?q=https://github.com/befernandezninoduoc/Sem8_POO_BenjaminFernandezNino.git] Fecha de entrega: [Fecha de Entrega]
+Repositorio GitHub: [https://github.com/befernandezninoduoc/Sem8_POO_BenjaminFernandezNino.git] Fecha de entrega: [14/12/2025]
 
 © Duoc UC | Escuela de Informática y Telecomunicaciones | Sumativa 3: Integrando Interfaces, Colecciones y GUI.
